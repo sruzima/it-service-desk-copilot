@@ -35,8 +35,6 @@ The application uses a fine-tuned Multilingual DistilBERT transformer model to c
 
 ## System Architecture
 
-![System Architecture](images/architecture.png)
-
 The system processes support tickets through tokenization, transformer-based classification, and business rules before displaying recommended actions.
 
 ## Dataset and Model Performance
@@ -118,8 +116,6 @@ This application is an educational and research prototype, not a production-read
 ## Author
 
 **Solomon Ruzima**
-
-Master of Professional Studies in Applied Artificial Intelligence — Northeastern University, Roux Institute.
 
 Combining IT infrastructure, platform engineering, cybersecurity, and artificial intelligence to build secure and intelligent solutions.
 
